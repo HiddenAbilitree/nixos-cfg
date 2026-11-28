@@ -20,6 +20,16 @@
     {
       home.packages = [
         (nvim.extend {
+          extraConfigLua = ''
+            if vim.env.TERN_IDENTITY then
+              local osc52 = require('vim.ui.clipboard.osc52')
+              vim.g.clipboard = {
+                name = 'tern',
+                copy = { ['+'] = { 'tern', 'copy' }, ['*'] = { 'tern', 'copy' } },
+                paste = { ['+'] = osc52.paste('+'), ['*'] = osc52.paste('*') },
+              }
+            end
+          '';
           plugins = {
             cloak.enable = lib.mkForce config.shell.nvim.cloak.enable;
             vimtex = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
