@@ -1,7 +1,7 @@
 local menu = "rofi -show drun"
 local mod = "SUPER"
 local browser = "brave"
-local terminal = "kitty"
+local terminal = "tern"
 local split_workspace_count = 9
 local obsidian_workspace_name = "obsidian"
 local obsidian_workspace_selector = "name:" .. obsidian_workspace_name

@@ -42,6 +42,6 @@ hl.window_rule({
   workspace = "2 silent",
 })
 hl.window_rule({ name = "loser-prism-workspace", match = { initial_class = ".*prism.*" }, workspace = "2 silent" })
-hl.window_rule({ name = "loser-kitty-workspace", match = { initial_class = "kitty" }, workspace = "3" })
+hl.window_rule({ name = "loser-tern-workspace", match = { initial_class = "so.stencil.tern" }, workspace = "3" })
 hl.window_rule({ name = "loser-equibop-workspace", match = { initial_class = "[Ee]quibop" }, workspace = "4" })
 hl.window_rule({ name = "loser-spotify-workspace", match = { initial_class = "[Ss]potify" }, workspace = "9" })

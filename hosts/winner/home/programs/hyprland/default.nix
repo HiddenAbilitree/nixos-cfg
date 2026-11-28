@@ -96,8 +96,8 @@ let
       silent = true;
     }
     {
-      name = "winner-kitty-workspace";
-      class = "kitty";
+      name = "winner-tern-workspace";
+      class = "so.stencil.tern";
       band = "primary";
       slot = 3;
     }

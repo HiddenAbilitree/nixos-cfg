@@ -52,4 +52,10 @@ lib.mkIf config.desktop.enable {
       zotero
     ];
 
+  home.activation.zoomWayland = lib.mkIf pkgs.stdenv.hostPlatform.isLinux (
+    lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+      run ${lib.getExe pkgs.crudini} --ini-options=nospace --set \
+        ${lib.escapeShellArg "${config.xdg.configHome}/zoomus.conf"} General xwayland false
+    ''
+  );
 }
