@@ -1401,11 +1401,11 @@
         "nixvim": "nixvim"
       },
       "locked": {
-        "lastModified": 1794375347,
-        "narHash": "sha256-MCuBV5maqSD11EDwVYKElyUXi5fn1J9XmTHTu0DmKnU=",
+        "lastModified": 1795904943,
+        "narHash": "sha256-tpX/i9lHTdarQVdJENVGTEswVt/4tSdfTH1d5BeZQNw=",
         "ref": "main",
-        "rev": "fab42ecc9229a7a3d0eccd75e4597c4279a6096e",
-        "revCount": 157,
+        "rev": "3e0804a4d4f4d00f946528a5bbc73812ba3fc312",
+        "revCount": 158,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/nixvim-cfg.git"
       },
