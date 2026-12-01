@@ -232,7 +232,7 @@ bind_exec(mod .. " + SHIFT + S", "grimblast --freeze copy area", { locked = true
 bind_exec(mod .. " + SHIFT + O", "hyprland-ocr --format markdown")
 bind_exec(mod .. " + SHIFT + L", "hyprland-ocr --format latex")
 bind_exec(mod .. " + SHIFT + T", "hyprland-ocr --format typst")
-bind_exec("Print", "grimblast copysave output", { locked = true })
+bind_exec("Print", "grimblast copysave output", { locked = true, auto_consuming = true })
 
 for _, binding in ipairs({
   { key = "XF86AudioRaiseVolume",  command = "wpctl set-volume @DEFAULT_SINK@ 0.01+",     repeating = true },
@@ -244,7 +244,7 @@ for _, binding in ipairs({
   { key = "XF86AudioNext",         command = "playerctl next" },
   { key = "XF86AudioPrev",         command = "playerctl previous" },
 }) do
-  local flags = { locked = true }
+  local flags = { locked = true, auto_consuming = true }
   if binding.repeating == true then
     flags.repeating = true
   end

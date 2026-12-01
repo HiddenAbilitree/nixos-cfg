@@ -18,6 +18,7 @@
         cf
         cloudflared
         devenv
+        huggingface-cli
         typst
         tokei
 
