@@ -48,6 +48,7 @@
       ]
       ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [
         bluetuith
+        packages-nix.packages.${pkgs.stdenv.hostPlatform.system}.nix-update
       ];
   };
 }
