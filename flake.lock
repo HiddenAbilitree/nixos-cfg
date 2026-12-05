@@ -220,11 +220,11 @@
         "nixpkgs": "nixpkgs_13"
       },
       "locked": {
-        "lastModified": 1796398145,
-        "narHash": "sha256-yIfEhMujknVEFWvkZcBKoZlBj7oo6sFSP25Dj2lYMUE=",
+        "lastModified": 1796438545,
+        "narHash": "sha256-Y63YWZgTNpr3xihWoimSg/OfecGu8ITKEqUS7xNNjeg=",
         "ref": "main",
-        "rev": "667789f81fab45b75077cd8eca33b8b7ead6a36c",
-        "revCount": 19,
+        "rev": "8b63d2668e7c897a1173abe21a9911cd87ae3746",
+        "revCount": 21,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/employment.git"
       },
@@ -1640,11 +1640,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1796415922,
-        "narHash": "sha256-DLAMfv3VUQVJ7VTJphZGRmfE25TzyvUOxkX7TjSLhvg=",
+        "lastModified": 1796439438,
+        "narHash": "sha256-f7ANhlvqRmZ2iyhWZfrUkvsoDM1W53I0KxDsZ0WMLE8=",
         "ref": "main",
-        "rev": "781233c3e3ede43723151998fbb6ebf6b85aa4bb",
-        "revCount": 179,
+        "rev": "920b799372443621fbaaeb1dadc8fb839f459eec",
+        "revCount": 180,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
