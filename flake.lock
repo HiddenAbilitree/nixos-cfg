@@ -927,11 +927,11 @@
     "kitty-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796313796,
-        "narHash": "sha256-j/AiWfSTW8mWNCxl/56WcECVQr9fV1BUTbxKrhlJbow=",
+        "lastModified": 1796402191,
+        "narHash": "sha256-RMGE9E2O+37u/FSSP2eq/lK+NPcv0TdDTVMQRcm88WA=",
         "owner": "kovidgoyal",
         "repo": "kitty",
-        "rev": "47caef8823e8ac32653eba950121a6a6104f3f79",
+        "rev": "6bbb47dc165218ef3003056cf66bd1145ebab686",
         "type": "github"
       },
       "original": {
@@ -1640,11 +1640,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1796439438,
-        "narHash": "sha256-f7ANhlvqRmZ2iyhWZfrUkvsoDM1W53I0KxDsZ0WMLE8=",
+        "lastModified": 1796440161,
+        "narHash": "sha256-9DqexqGKVDY4ugf4oTXGxee3pV3G+ccJo6kgUr58fW4=",
         "ref": "main",
-        "rev": "920b799372443621fbaaeb1dadc8fb839f459eec",
-        "revCount": 180,
+        "rev": "0dbd909f05547906be96e5728719c4c6fc4dfed7",
+        "revCount": 181,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
