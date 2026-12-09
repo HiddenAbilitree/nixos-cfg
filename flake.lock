@@ -927,11 +927,11 @@
     "kitty-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796579235,
-        "narHash": "sha256-Y1QQl6PuoKQ92ZxdjLzyffT9/OSn1ijpkf9O3zuNpGE=",
+        "lastModified": 1796643084,
+        "narHash": "sha256-MN0/YCkNcXlDZCzX7C7F+D2f78/i8i5YIJW62J746wU=",
         "owner": "kovidgoyal",
         "repo": "kitty",
-        "rev": "2886bf7f94eafe5c1c87f76e0c8f94a2c5b332fc",
+        "rev": "b302dcb5b221565167d441d450d8458360f0e177",
         "type": "github"
       },
       "original": {
@@ -1640,11 +1640,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1796669890,
-        "narHash": "sha256-9hhv4hiPQXBd+2a8opj8+61Sj2LTM3alByvSpoyXVes=",
+        "lastModified": 1796752778,
+        "narHash": "sha256-SP4T9EEIyN33aUfWC7Y1XG+GUir3524AA0KyHPZ5ICg=",
         "ref": "main",
-        "rev": "3cf16c095d3ce0f59dae45706ad7c884288c22f9",
-        "revCount": 186,
+        "rev": "942267012ddf026c093eb0faee3dd60cd93dcecd",
+        "revCount": 187,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
@@ -1744,11 +1744,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1796340984,
-        "narHash": "sha256-xL8PZCkl7ZyMiMcKC2TufNREPlmalHAJnUyqU2dByWw=",
+        "lastModified": 1796802033,
+        "narHash": "sha256-gz6tnts9G5uls+ZdCrdKlRNs+nlb6VIfsPTgZC8JQ08=",
         "ref": "main",
-        "rev": "7271d5a1bdaf884fbc596ffddb521eb2357334e3",
-        "revCount": 255,
+        "rev": "2c7641f20c27593e5807125578eb894c21b953e0",
+        "revCount": 257,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/private-nixos-cfg.git"
       },
@@ -1946,11 +1946,11 @@
         "nixpkgs": "nixpkgs_17"
       },
       "locked": {
-        "lastModified": 1796303628,
-        "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+        "lastModified": 1796436265,
+        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
         "type": "github"
       },
       "original": {
