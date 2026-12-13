@@ -977,11 +977,11 @@
     "kitty-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797002020,
-        "narHash": "sha256-ta2NgYDQe8vDTzBXV1+JrKpnUMmayOEqqdXVmuFmiHE=",
+        "lastModified": 1797067120,
+        "narHash": "sha256-BsCfv3M3zEYrJB0USSJFR7FaObLj4iEzxoW9UhCgeRw=",
         "owner": "kovidgoyal",
         "repo": "kitty",
-        "rev": "68a456468afa3cad755cd20efd73c19b1c038dfb",
+        "rev": "226b6156ed73479ea1eee03b1416101138062515",
         "type": "github"
       },
       "original": {
@@ -1583,11 +1583,11 @@
         "nixvim": "nixvim"
       },
       "locked": {
-        "lastModified": 1795904943,
-        "narHash": "sha256-tpX/i9lHTdarQVdJENVGTEswVt/4tSdfTH1d5BeZQNw=",
+        "lastModified": 1797121895,
+        "narHash": "sha256-MzjqnzdUJqBSqsFisC64D8dtADR2s+refvkQl6Vhtww=",
         "ref": "main",
-        "rev": "3e0804a4d4f4d00f946528a5bbc73812ba3fc312",
-        "revCount": 158,
+        "rev": "601bd38e8636d6ae1f615edf0842a3d36efc7cc2",
+        "revCount": 159,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/nixvim-cfg.git"
       },
@@ -1690,11 +1690,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1797030618,
-        "narHash": "sha256-XsReU35Illdypq9I3l0v7WMFXhArvMw9eUCG2eJgrew=",
+        "lastModified": 1797112809,
+        "narHash": "sha256-0db4SZEp0t9oT7M6wZflNh9LasqXwsX0CDHVzGEy8B0=",
         "ref": "main",
-        "rev": "1f8f01650878d9c0931a7df70c9ac4996cd144f7",
-        "revCount": 190,
+        "rev": "cdfe534ef149eff7c14426e02a961d651f6783a2",
+        "revCount": 191,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
