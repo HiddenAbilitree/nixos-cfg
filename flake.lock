@@ -977,11 +977,11 @@
     "kitty-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797459474,
-        "narHash": "sha256-CkOuGfyPKSdB7ekdcN4nd98w3IqH2aKVzuIPsG3jSuA=",
+        "lastModified": 1797570378,
+        "narHash": "sha256-0sjfPT67yhCt2vLjftVpP9lcyuzB2sfwRhzVt7G3l04=",
         "owner": "kovidgoyal",
         "repo": "kitty",
-        "rev": "a2485036c461c95e0e8f1649e801923a63bbbd99",
+        "rev": "018fe59877baee6667e1ac35e86df2aeab23d751",
         "type": "github"
       },
       "original": {
@@ -1039,11 +1039,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1797584685,
-        "narHash": "sha256-8NEhrU9XeZYhNfsnbfZ5djAUqGS66b8W/Cv6XLm0X70=",
+        "lastModified": 1797596305,
+        "narHash": "sha256-zi8uq/bdlmmNCqUis6KKwefVQJznGmDxeqC/W3cDkNk=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "ec24f2a6de37e3cefb6f186d2e7fed62376e01d0",
+        "rev": "25a486406a87683907be324297a08bacd537f865",
         "type": "github"
       },
       "original": {
@@ -1340,11 +1340,11 @@
     },
     "nixpkgs_14": {
       "locked": {
-        "lastModified": 1797333387,
-        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -1690,11 +1690,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1797593138,
-        "narHash": "sha256-lUYYYEHkGAsJx7U/MgB1rGaYm6ArN0Br6LddjVbElXk=",
+        "lastModified": 1797596470,
+        "narHash": "sha256-QZEOuQXVAzfPIbZn9Gp84opfnGoxySdwueLwvF2sWCw=",
         "ref": "main",
-        "rev": "3a9931645ff9aadea541e832ab3cb569b69693ea",
-        "revCount": 198,
+        "rev": "fb5088a2293ec3524df20c6f9752dbc4556451a6",
+        "revCount": 201,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
@@ -1711,11 +1711,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797592450,
-        "narHash": "sha256-py698Z9jvw6VaGQxMiM+J77N94VCj6jZiPzxk+YXr/c=",
+        "lastModified": 1797595973,
+        "narHash": "sha256-hvzEMyLlXKXMv/4ySvMMTAI73Zdkjx0qmpbXwUp5w/M=",
         "owner": "getpaseo",
         "repo": "paseo",
-        "rev": "d143e6266f0ccb3c28c802ec0635b8ff03eafdf9",
+        "rev": "8acdb6d75036880e1b71f039111435b30cd70235",
         "type": "github"
       },
       "original": {
