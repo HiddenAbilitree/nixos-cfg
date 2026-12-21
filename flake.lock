@@ -180,6 +180,21 @@
     },
     "crane_6": {
       "locked": {
+        "lastModified": 1797626930,
+        "narHash": "sha256-nyuiKlVSUR0uSPxoChkjRiOyr9zib9OAqIDFeCLYntU=",
+        "owner": "ipetkov",
+        "repo": "crane",
+        "rev": "d34be037e76a38deabf3b0e5605781e667f806f0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ipetkov",
+        "repo": "crane",
+        "type": "github"
+      }
+    },
+    "crane_7": {
+      "locked": {
         "lastModified": 1790899423,
         "narHash": "sha256-THGtz65UGJU+sonZidRboyCMk+9DclpMF7pwL4uDV4M=",
         "owner": "ipetkov",
@@ -328,10 +343,33 @@
     "fenix_5": {
       "inputs": {
         "nixpkgs": [
-          "wynn",
+          "packages-nix",
+          "scroll",
           "nixpkgs"
         ],
         "rust-analyzer-src": "rust-analyzer-src_5"
+      },
+      "locked": {
+        "lastModified": 1797768663,
+        "narHash": "sha256-5nsFIfTtv6JMJFBIEXNWG6CcFXVPQQ2MLP97Z/6BXGA=",
+        "owner": "nix-community",
+        "repo": "fenix",
+        "rev": "66700cdbbb2ce4ba0009665bcb008f4525d4aaf2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "fenix",
+        "type": "github"
+      }
+    },
+    "fenix_6": {
+      "inputs": {
+        "nixpkgs": [
+          "wynn",
+          "nixpkgs"
+        ],
+        "rust-analyzer-src": "rust-analyzer-src_6"
       },
       "locked": {
         "lastModified": 1790943170,
@@ -492,7 +530,7 @@
     },
     "flake-utils_2": {
       "inputs": {
-        "systems": "systems_8"
+        "systems": "systems_9"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -1687,14 +1725,15 @@
         "nix-bisect": "nix-bisect",
         "nix-update": "nix-update",
         "nixpkgs": "nixpkgs_14",
+        "scroll": "scroll",
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1797767683,
-        "narHash": "sha256-1G8kuVG+bSF0Rmic2T9NvBeq813xez0ovhIXRgk/NkY=",
+        "lastModified": 1797863540,
+        "narHash": "sha256-/C2OxDZBamz4pLnO1XJzBJ/7nCzkLxx6ZUrtQM1yEU4=",
         "ref": "main",
-        "rev": "2c2a0be8b0dbe3e7df118bd8562b19e73eec9b81",
-        "revCount": 203,
+        "rev": "6c2d461751055c40098b5fb95dfd4b75c87c7a21",
+        "revCount": 207,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
@@ -1794,11 +1833,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1797565883,
-        "narHash": "sha256-2Y6hjOLvIU/hxbxQE/RSjsTnwDRQIa/UTAq/9ZHpmKU=",
+        "lastModified": 1797825260,
+        "narHash": "sha256-HOScPGgZ+TDCBTakhFVlZ1uEc4nxX+3qqP87LdjkNO4=",
         "ref": "main",
-        "rev": "38c173377e6d92f19467badb8eb501cc8f7c9d14",
-        "revCount": 262,
+        "rev": "b0bac3c0f1c557affd25c4369340a03db0d4ba5e",
+        "revCount": 263,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/private-nixos-cfg.git"
       },
@@ -1838,7 +1877,7 @@
         "sops-nix": "sops-nix_2",
         "spicetify-nix": "spicetify-nix",
         "split-monitor-workspaces": "split-monitor-workspaces",
-        "systems": "systems_10",
+        "systems": "systems_11",
         "twopass": "twopass",
         "vicinae": "vicinae",
         "wynn": "wynn"
@@ -1915,6 +1954,23 @@
     "rust-analyzer-src_5": {
       "flake": false,
       "locked": {
+        "lastModified": 1797702797,
+        "narHash": "sha256-y5nvSosIciUZ0auKbAM9yuIgNDrx2PDwAnYn6ZVQpv8=",
+        "owner": "rust-lang",
+        "repo": "rust-analyzer",
+        "rev": "642572e08c39b7108e9dba45edfad95cb8966a0c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rust-lang",
+        "ref": "nightly",
+        "repo": "rust-analyzer",
+        "type": "github"
+      }
+    },
+    "rust-analyzer-src_6": {
+      "flake": false,
+      "locked": {
         "lastModified": 1790847093,
         "narHash": "sha256-rdozQQrPNIUIRX8Wy8A58IUCPARJ3UNQI1JeXaFACgk=",
         "owner": "rust-lang",
@@ -1971,6 +2027,31 @@
         "type": "github"
       }
     },
+    "scroll": {
+      "inputs": {
+        "crane": "crane_6",
+        "fenix": "fenix_5",
+        "nixpkgs": [
+          "packages-nix",
+          "nixpkgs"
+        ],
+        "systems": "systems_8"
+      },
+      "locked": {
+        "lastModified": 1797863426,
+        "narHash": "sha256-6t1RebEKJFfvszbg+il5WYBPgcnHB3IvIyhHSZaVtQU=",
+        "ref": "main",
+        "rev": "ac1e8ccdbb35b56976f250208845fb3d448a261c",
+        "revCount": 3,
+        "type": "git",
+        "url": "ssh://git@github.com/HiddenAbilitree/scroll.git"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "ssh://git@github.com/HiddenAbilitree/scroll.git"
+      }
+    },
     "slop": {
       "inputs": {
         "flake-utils": "flake-utils_2",
@@ -1996,11 +2077,11 @@
         "nixpkgs": "nixpkgs_17"
       },
       "locked": {
-        "lastModified": 1796436265,
-        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
+        "lastModified": 1796704025,
+        "narHash": "sha256-aE8NIdGrZ/b9c6htSyYU7kl9tEXyLayCduCYMewX1Yw=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
+        "rev": "031cadb3ecf121a36c6808fd920bc7475e4215e7",
         "type": "github"
       },
       "original": {
@@ -2056,7 +2137,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "systems": "systems_9"
+        "systems": "systems_10"
       },
       "locked": {
         "lastModified": 1797760855,
@@ -2118,11 +2199,26 @@
         "type": "github"
       },
       "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_11": {
+      "locked": {
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "type": "github"
+      },
+      "original": {
         "id": "systems",
         "type": "indirect"
       }
     },
-    "systems_11": {
+    "systems_12": {
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
@@ -2136,7 +2232,7 @@
         "type": "indirect"
       }
     },
-    "systems_12": {
+    "systems_13": {
       "locked": {
         "lastModified": 1791244623,
         "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
@@ -2242,26 +2338,26 @@
     },
     "systems_8": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "lastModified": 1689347949,
+        "narHash": "sha256-12tWmuL2zgBgZkdoB6qXZsgJEH9LR3oUgpaQq2RbI80=",
         "owner": "nix-systems",
-        "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "repo": "default-linux",
+        "rev": "31732fcf5e8fea42e59c2488ad31a0e651500f68",
         "type": "github"
       },
       "original": {
         "owner": "nix-systems",
-        "repo": "default",
+        "repo": "default-linux",
         "type": "github"
       }
     },
     "systems_9": {
       "locked": {
-        "lastModified": 1791244623,
-        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
         "owner": "nix-systems",
         "repo": "default",
-        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
         "type": "github"
       },
       "original": {
@@ -2292,7 +2388,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "systems": "systems_11"
+        "systems": "systems_12"
       },
       "locked": {
         "lastModified": 1757824515,
@@ -2313,7 +2409,7 @@
         "nixpkgs": "nixpkgs_19",
         "numen": "numen",
         "soulver-cpp": "soulver-cpp",
-        "systems": "systems_12"
+        "systems": "systems_13"
       },
       "locked": {
         "lastModified": 1797428259,
@@ -2331,8 +2427,8 @@
     },
     "wynn": {
       "inputs": {
-        "crane": "crane_6",
-        "fenix": "fenix_5",
+        "crane": "crane_7",
+        "fenix": "fenix_6",
         "nixpkgs": [
           "nixpkgs"
         ],
