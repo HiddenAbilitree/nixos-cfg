@@ -103,20 +103,6 @@ in
       database.passwordFile = config.sops.secrets.dokploy-db-pwd.path;
       encryption.keyFile = config.sops.secrets.dokploy-encryption-key.path;
     };
-
-    paseo = {
-      enable = true;
-      user = "ezhang";
-      group = "users";
-      listenAddress = "10.100.0.1";
-      port = 6767;
-      hostnames = [ "thething" ];
-      relay = {
-        enable = true;
-        mode = "hosted";
-      };
-      environment.PASEO_RELAY_ENABLED = "true";
-    };
   };
 
   boot.kernelPackages = lib.mkForce latestKernelPackage;

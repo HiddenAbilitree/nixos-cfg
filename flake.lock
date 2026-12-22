@@ -1015,11 +1015,11 @@
     "kitty-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797668439,
-        "narHash": "sha256-cBnlqJRibjrArqt/HygSuiEInL/IU4GmhZAowv+Qwx8=",
+        "lastModified": 1797871114,
+        "narHash": "sha256-RfsPZwCMvdBx67U2hUg5ll/tb4o8ESkidN4LoUSHd64=",
         "owner": "kovidgoyal",
         "repo": "kitty",
-        "rev": "48b43e2b4f3c596b8f74d10570cf18583952e5a9",
+        "rev": "9775db3406b93fb57eb592ca2674571dcbe1211a",
         "type": "github"
       },
       "original": {
@@ -1729,11 +1729,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1797864939,
-        "narHash": "sha256-7S4IQHw5D0qoz1tarB/IF3bVVdd1wQtaEV0oRYCi6Tg=",
+        "lastModified": 1797947239,
+        "narHash": "sha256-LjRq6BjBc+YHUMqHMc0h3gMZmab7BYVTnUoJmzHYQlE=",
         "ref": "main",
-        "rev": "87d1029bc31bbd7a67bec2ceae6a3a642fa9f9b2",
-        "revCount": 210,
+        "rev": "0b8ed30eece9b8cb5db81417373bf5f8837081ca",
+        "revCount": 211,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
@@ -1741,26 +1741,6 @@
         "ref": "main",
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
-      }
-    },
-    "paseo": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797939343,
-        "narHash": "sha256-if4QOsJyEwwAR1heGZak1ZuTkF1hCAl6JrpbhxxQZ7I=",
-        "owner": "getpaseo",
-        "repo": "paseo",
-        "rev": "5478be2dd5c037496bce3161bb7a5dc9fd5c4a40",
-        "type": "github"
-      },
-      "original": {
-        "owner": "getpaseo",
-        "repo": "paseo",
-        "type": "github"
       }
     },
     "pre-commit": {
@@ -1833,11 +1813,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1797825260,
-        "narHash": "sha256-HOScPGgZ+TDCBTakhFVlZ1uEc4nxX+3qqP87LdjkNO4=",
+        "lastModified": 1797963467,
+        "narHash": "sha256-Obn1Enz+ExHTsvcGZJUhsEPs/IKzzzAdMFYkmClLWfE=",
         "ref": "main",
-        "rev": "b0bac3c0f1c557affd25c4369340a03db0d4ba5e",
-        "revCount": 263,
+        "rev": "2a7e7e4b37b505f0dd6b792060800ec9ff7c16ad",
+        "revCount": 265,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/private-nixos-cfg.git"
       },
@@ -1870,7 +1850,6 @@
         "noctalia": "noctalia",
         "ocr": "ocr",
         "packages-nix": "packages-nix",
-        "paseo": "paseo",
         "prismlauncher": "prismlauncher",
         "private": "private",
         "slop": "slop",
