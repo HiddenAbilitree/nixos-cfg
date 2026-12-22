@@ -215,11 +215,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797831594,
-        "narHash": "sha256-g3pRPnE1Tp53eoaaEpDQSryDX2CSKh25rW2f+Hz+l78=",
+        "lastModified": 1797949780,
+        "narHash": "sha256-XwF3dhY89Ztg4EbR8qpMmMKSh+DkQxdv7xvbB/QtM/w=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "3e14a26897708a94c42a5ffdf1a5b5b20a46138f",
+        "rev": "2e99380b326b8007a24c3ab27551a9de8c652e1c",
         "type": "github"
       },
       "original": {
@@ -573,11 +573,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797901155,
-        "narHash": "sha256-z77bMK2N3WiM0BJemGa6qrSoD6H6tdo/STmk4VJI2EA=",
+        "lastModified": 1797952057,
+        "narHash": "sha256-kTBmZtcm7DCGn35qvQnaWxCSBhoJj9eTyIooOSQiiJc=",
         "owner": "forkprince",
         "repo": "nur-packages",
-        "rev": "3c1029524cba21b28e5a9169dc49d19f94116495",
+        "rev": "c0da087eba0a083deceeb16d99639754cac62b03",
         "type": "github"
       },
       "original": {
@@ -593,11 +593,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797920665,
-        "narHash": "sha256-yZuW6rHmTeupJsav/wrLQDd98EelpRHY67BN71h4G/A=",
+        "lastModified": 1797947730,
+        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "69436795f4d77a0db0af50be012a19f746a44517",
+        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
         "type": "github"
       },
       "original": {
@@ -1077,11 +1077,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1797914558,
-        "narHash": "sha256-GfnyDbRNTTvoq4JnLSy+d3jRMTDyklHALmmctLYRoto=",
+        "lastModified": 1797962537,
+        "narHash": "sha256-PctvIZFwdYFM+5AotGFcUnsZJq8ZpmCIVa9CBp+f9fY=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "e74d995463b46319bf3099c232e768a1316e562c",
+        "rev": "2185735114af13d074fcf8f325fb7ac49c6a85b4",
         "type": "github"
       },
       "original": {
@@ -2391,11 +2391,11 @@
         "systems": "systems_13"
       },
       "locked": {
-        "lastModified": 1797428259,
-        "narHash": "sha256-UXRHfW7u8B0guKSHSnLh1k+veXP5jfmI0mKd8jGmSsg=",
+        "lastModified": 1797956338,
+        "narHash": "sha256-lkU6aoyX+VjuwsDCXk+dTxKWB7SvJhaE3v4H2i3JDso=",
         "owner": "vicinaehq",
         "repo": "vicinae",
-        "rev": "ed0e22a9e3466d5fb8020d53b408cbe2ec183184",
+        "rev": "0cfff28b919edf7b5ee336e4f9f0aade837065c5",
         "type": "github"
       },
       "original": {
