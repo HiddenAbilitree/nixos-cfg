@@ -1,4 +1,4 @@
-{ root, ... }: {
+{ config, root, ... }: {
   services.hyprpaper = {
     settings =
       let
@@ -14,8 +14,8 @@
         wallpaper = [
           # ",${root}/assets/wallpapers/1920x1080/mount_fuji.png"
           # "DP-1,${root}/assets/wallpapers/2560x1440/field.png"
-          "DP-1,${root}/assets/wallpapers/2560x1440/${bg}/left.png"
-          "DP-2,${root}/assets/wallpapers/2560x1440/${bg}/right.png"
+          "${config.desktop.monitors.left},${root}/assets/wallpapers/2560x1440/${bg}/left.png"
+          "${config.desktop.monitors.right},${root}/assets/wallpapers/2560x1440/${bg}/right.png"
         ];
       };
   };

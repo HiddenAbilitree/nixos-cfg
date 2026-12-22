@@ -109,6 +109,28 @@ let
         }
       '';
 
+  agyHeaderFlags =
+    name: server:
+    concatStringsSep " " (
+      mapAttrsToList (header: value: "--header ${escapeShellArg "${header}: ${value}"}") server.headers
+      ++ lib.optional (
+        server.bearerTokenFile != null
+      ) ''--header "Authorization: $(${authorizationHeader name server})"''
+    );
+
+  agyAdd =
+    name: server:
+    if server.type == "stdio" then
+      ''
+        ${agents.antigravity-cli}/bin/agy mcp add ${envFlags server.env} ${escapeShellArg name} -- ${
+          escapeShellArgs ([ server.command ] ++ server.args)
+        }
+      ''
+    else
+      ''
+        ${agents.antigravity-cli}/bin/agy mcp add ${agyHeaderFlags name server} ${escapeShellArg name} ${escapeShellArg server.url}
+      '';
+
   claudeAdd = name: server: ''
     ${agents.claude-code}/bin/claude mcp add-json ${escapeShellArg name} ${escapeShellArg (toClaudeJson name server)} --scope user
   '';
@@ -124,8 +146,7 @@ let
       stateName,
     }:
     lib.hm.dag.entryAfter [ "writeBoundary" ] ''
-      state_dir=${escapeShellArg "${config.xdg.stateHome}/home-manager"}
-      state_file="$state_dir/${stateName}"
+      state_file=${escapeShellArg "${config.xdg.stateHome}/home-manager/${stateName}"}
 
       if [[ -f "$state_file" ]]; then
         while IFS= read -r server; do
@@ -135,8 +156,7 @@ let
 
       ${additions}
 
-      ${pkgs.coreutils}/bin/mkdir -p "$state_dir"
-      ${pkgs.coreutils}/bin/cp ${managedNames} "$state_file"
+      ${pkgs.coreutils}/bin/install -D -m 644 ${managedNames} "$state_file"
     '';
 in
 {
@@ -250,6 +270,15 @@ in
         remove = "mcp remove --scope user";
         additions = concatStringsSep "" (mapAttrsToList claudeAdd servers);
         stateName = "ai-mcp-claude-servers";
+      };
+    })
+
+    (mkIf config.ai.harnesses.antigravity-cli.enable {
+      home.activation.aiMcpAntigravity = syncServers {
+        binary = "${agents.antigravity-cli}/bin/agy";
+        remove = "mcp remove";
+        additions = concatStringsSep "" (mapAttrsToList agyAdd servers);
+        stateName = "ai-mcp-antigravity-servers";
       };
     })
 

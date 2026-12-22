@@ -27,12 +27,20 @@
     lanzaboote.pkiBundle = lib.mkForce "/var/lib/sbctl";
     kernel.sysctl = {
       "vm.max_map_count" = 1048576;
+      "vm.swappiness" = 180;
+      "vm.page-cluster" = 0;
+      "vm.dirty_bytes" = 268435456;
+      "vm.dirty_background_bytes" = 67108864;
     };
+  };
+
+  zramSwap = {
+    enable = true;
+    memoryPercent = 100;
   };
 
   syncthing.enable = false;
   distributed-builds.enable = true;
-  swap.enable = true;
 
   mullvad.enable = true;
   ollama.enable = true;
@@ -104,6 +112,7 @@
       ratbagd.enable = true;
       keyboard.enable = true;
       mouse.enable = true;
+      scroll.enable = true;
       sunshine.enable = true;
     };
   };

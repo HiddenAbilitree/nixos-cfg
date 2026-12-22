@@ -24,6 +24,7 @@ let
   );
 
   harnessPaths = {
+    antigravity-cli = ".gemini/AGENTS.md";
     claude-code = ".claude/CLAUDE.md";
     codex = ".codex/AGENTS.md";
     oh-my-codex = ".codex/AGENTS.md";

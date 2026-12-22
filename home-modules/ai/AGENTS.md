@@ -3,6 +3,8 @@
 This is a NixOS system. Use `nix-shell -p ... --run "..."` for one time commands
 that require packages that are not in your current environment.
 
+Whenever possible, offload CPU heavy tasks to `thething` ssh host.
+
 ## General Style Guidelines
 
 - Do not include comments in final code output.
@@ -49,6 +51,11 @@ more.
 
 The following rules apply to every task in this project unless explicitly
 overridden.
+
+When you need to visually check something (e.g., take a screenshot), do it
+headlessly (headless browser or soemthing like xvfb). Don't open windows on my
+existing display unless explicitly asked. Additionally, make sure to mute any
+audio or explicitly change the output device. Make sure to clean up after.
 
 ### Rule 1 — Think Before Coding
 

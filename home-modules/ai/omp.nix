@@ -55,6 +55,11 @@ in
       codexResets.autoRedeem = "no";
       hideThinkingBlock = true;
       browser.relay = true;
+      retry = {
+        usageAwareFallback = true;
+        usageReservePct = 5;
+        usageReservePolicy = "auto";
+      };
     };
 
     home.activation.ompSettings = lib.hm.dag.entryAfter [ "linkGeneration" ] ''
