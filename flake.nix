@@ -41,11 +41,6 @@
       url = "github:numtide/llm-agents.nix";
     };
 
-    paseo = {
-      url = "github:getpaseo/paseo";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     nix-dokploy.url = "github:el-kurto/nix-dokploy";
 
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
@@ -180,17 +175,14 @@
           system = "x86_64-linux";
           secureboot = true;
           install = false;
-          modulesx = [ inputs.paseo.nixosModules.default ];
+          modulesx = [ ];
         };
         thething = mkHost {
           hostName = "thething";
           system = "x86_64-linux";
           secureboot = false;
           install = false;
-          modulesx = [
-            inputs.nix-dokploy.nixosModules.default
-            inputs.paseo.nixosModules.default
-          ];
+          modulesx = [ inputs.nix-dokploy.nixosModules.default ];
         };
         wsl = mkHost {
           hostName = "wsl";

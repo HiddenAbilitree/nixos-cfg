@@ -11,6 +11,7 @@
   ];
 
   ai.harnesses = {
+    antigravity-cli.enable = true;
     # codex.enable = true;
     # oh-my-codex.enable = true;
     omp.enable = true;

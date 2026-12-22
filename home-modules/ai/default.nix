@@ -2,28 +2,19 @@
   config,
   lib,
   llm-agents,
-  paseo,
   pkgs,
   ...
 }:
 let
-  inherit (lib)
-    mkEnableOption
-    optional
-    ;
+  inherit (lib) mkEnableOption;
   agents = llm-agents.packages.${pkgs.stdenv.hostPlatform.system};
-  paseoDesktop = paseo.packages.${pkgs.stdenv.hostPlatform.system}.desktop.overrideAttrs (old: {
-    preBuild = ''
-      ${old.preBuild or ""}
-      npm run postinstall
-    '';
-  });
   skillsDirectory = ./skills;
   skillNames = builtins.attrNames (
     lib.filterAttrs (_: type: type == "directory") (builtins.readDir skillsDirectory)
   );
 
   harnessPaths = {
+    antigravity-cli = ".gemini/AGENTS.md";
     claude-code = ".claude/CLAUDE.md";
     codex = ".codex/AGENTS.md";
     oh-my-codex = ".codex/AGENTS.md";
@@ -79,18 +70,11 @@ in
     ./omp.nix
   ];
 
-  options.ai = {
-    harnesses = harnessOptions;
-    paseo.enable = lib.mkOption {
-      type = lib.types.bool;
-      default = config.desktop.enable && pkgs.stdenv.hostPlatform.isLinux;
-      description = "Whether to enable the Paseo desktop environment for coding agents.";
-    };
-  };
+  options.ai.harnesses = harnessOptions;
 
   config = {
     home.file = builtins.listToAttrs (agentLinks ++ skillLinks);
-    home.packages = enabledPackages ++ optional config.ai.paseo.enable paseoDesktop;
+    home.packages = enabledPackages;
     programs.git.ignores = [
       ".omx"
       "**/.claude/settings.local.json"

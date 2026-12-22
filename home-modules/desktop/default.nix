@@ -24,6 +24,7 @@ in
       ./mpv
       ./noctalia
       ./notifications
+      ./obsidian
       ./positron
     ]
     ++ [ ./packages ]
@@ -106,6 +107,7 @@ in
           noctalia.enable = lib.mkDefault false;
           positron.enable = lib.mkDefault true;
           notifications.enable = lib.mkDefault true;
+          obsidian.enable = lib.mkDefault true;
           tern.enable = lib.mkDefault true;
           vicinae.enable = lib.mkDefault false;
           waybar.enable = lib.mkDefault true;

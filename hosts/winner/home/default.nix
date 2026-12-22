@@ -1,9 +1,9 @@
 { pkgs, wynn, ... }:
 let
   monitors = {
-    left = "DP-1";
-    right = "DP-2";
-    primary = "left";
+    left = "DP-2";
+    right = "DP-1";
+    primary = "right";
   };
 in
 {

@@ -1,6 +1,7 @@
 {
   config,
   lib,
+  packages-nix,
   pkgs,
   ...
 }:
@@ -30,6 +31,7 @@ lib.mkIf config.desktop.enable {
     ++ lib.optionals stdenv.hostPlatform.isLinux [
       blender
       easyeffects
+      packages-nix.packages.${pkgs.stdenv.hostPlatform.system}.employment
       font-manager
       google-chrome
       hyprsunset

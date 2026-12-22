@@ -24,5 +24,10 @@
       url = "https://doop.design/mcp";
       bearerTokenFile = osConfig.sops.secrets.doop-api-key.path;
     };
+    markets = {
+      type = "http";
+      url = "https://backtests.ericzhang.click/mcp";
+      bearerTokenFile = osConfig.sops.secrets.markets-mcp-token.path;
+    };
   };
 }

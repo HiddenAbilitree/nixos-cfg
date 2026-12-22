@@ -157,7 +157,7 @@ in
       })
 
       hl.monitor({ output = "${monitors.left}", mode = "highrr", position = "0x0", scale = "1" })
-      hl.monitor({ output = "${monitors.right}", mode = "highrr", position = "2560x0", scale = "1" })
+      hl.monitor({ output = "${monitors.right}", mode = "highrr", position = "1920x0", scale = "1" })
     ''
     + ''
 

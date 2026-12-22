@@ -13,7 +13,6 @@
     ./paddleocr
     ./printing.nix
     ./ssh.nix
-    ./swap.nix
     ./syncthing.nix
     ./tern.nix
     ./virtualization
