@@ -573,11 +573,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797952057,
-        "narHash": "sha256-kTBmZtcm7DCGn35qvQnaWxCSBhoJj9eTyIooOSQiiJc=",
+        "lastModified": 1797991183,
+        "narHash": "sha256-KwlwLx5S28fwmCZOoKvm+bSPNU1bq0SQd1/oq7TiRaM=",
         "owner": "forkprince",
         "repo": "nur-packages",
-        "rev": "c0da087eba0a083deceeb16d99639754cac62b03",
+        "rev": "ad661e511f89fc40a46e94dd0f3dc4d1846661d6",
         "type": "github"
       },
       "original": {
@@ -704,11 +704,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1797870083,
-        "narHash": "sha256-gDZU8wyeBQxP0kaqUo3mJYF6uiOvGnvV7W5FKgIlWOs=",
+        "lastModified": 1797973850,
+        "narHash": "sha256-ThKjoLLr3E7IbYGyKkozuo7kNxYy/gy28Mc1DKt/7so=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "f8f9425637746880df0a23662c4d892e9ed86c6e",
+        "rev": "34a022239b08a9b62b02cf1edba0ade660db2e10",
         "type": "github"
       },
       "original": {
@@ -1077,11 +1077,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1797962537,
-        "narHash": "sha256-PctvIZFwdYFM+5AotGFcUnsZJq8ZpmCIVa9CBp+f9fY=",
+        "lastModified": 1797984630,
+        "narHash": "sha256-uX4oCGNG/G8bWZJmu6+lqUm6YkzBrc9cO/fUhv4ynf4=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "2185735114af13d074fcf8f325fb7ac49c6a85b4",
+        "rev": "bb6f430c262539e5f9761e856ca232c498fdfc08",
         "type": "github"
       },
       "original": {
@@ -1729,11 +1729,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1797947239,
-        "narHash": "sha256-LjRq6BjBc+YHUMqHMc0h3gMZmab7BYVTnUoJmzHYQlE=",
+        "lastModified": 1797981887,
+        "narHash": "sha256-veV+VzTxHGy5bT03eghwRAvEPf3fHQWn+DGSeyC3+0M=",
         "ref": "main",
-        "rev": "0b8ed30eece9b8cb5db81417373bf5f8837081ca",
-        "revCount": 211,
+        "rev": "94f2fd68ac181f21362cf38d568fb51237c7f4b9",
+        "revCount": 213,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
@@ -2017,11 +2017,11 @@
         "systems": "systems_8"
       },
       "locked": {
-        "lastModified": 1797864815,
-        "narHash": "sha256-3T0oWssrIAepnueDalieI4aZgmsybPBZ3Aep+NM1T2M=",
+        "lastModified": 1797981301,
+        "narHash": "sha256-O6ksXiUj2HBjcoy7fiVvzFC9dC3mU4JRP1dypf0bz78=",
         "ref": "main",
-        "rev": "f91ee933a836d3832d41abe627ca5b5135af37de",
-        "revCount": 4,
+        "rev": "b948570ef9446b3adc394465fa924b494bc81f52",
+        "revCount": 5,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/scroll.git"
       },
@@ -2391,11 +2391,11 @@
         "systems": "systems_13"
       },
       "locked": {
-        "lastModified": 1797956338,
-        "narHash": "sha256-lkU6aoyX+VjuwsDCXk+dTxKWB7SvJhaE3v4H2i3JDso=",
+        "lastModified": 1797970791,
+        "narHash": "sha256-NF3fDnTSisdhkpt+xhoUM2P/Cioap7YZbpsz2smfKac=",
         "owner": "vicinaehq",
         "repo": "vicinae",
-        "rev": "0cfff28b919edf7b5ee336e4f9f0aade837065c5",
+        "rev": "70b67a60412f3dbdcd7d11e8a324ca6486e2b515",
         "type": "github"
       },
       "original": {
