@@ -235,11 +235,11 @@
         "nixpkgs": "nixpkgs_13"
       },
       "locked": {
-        "lastModified": 1797614943,
-        "narHash": "sha256-I0SdR4QsrW3NoWO7vOLHwoddEpUIuJ/+hPMT6vawSL0=",
+        "lastModified": 1798140827,
+        "narHash": "sha256-KHe/ukCvrwN7MyEcB7z1n72jh7c2SjBmHeix5ChMt2g=",
         "ref": "main",
-        "rev": "c68fd12f0b3bd4880a6790c87439c1a6bb96ffb7",
-        "revCount": 22,
+        "rev": "604030b81f5dda56160801b239870a227b42bf94",
+        "revCount": 23,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/employment.git"
       },
@@ -1015,11 +1015,11 @@
     "kitty-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797871114,
-        "narHash": "sha256-RfsPZwCMvdBx67U2hUg5ll/tb4o8ESkidN4LoUSHd64=",
+        "lastModified": 1798086296,
+        "narHash": "sha256-1uAN3nLl3/mZL8Hir/ziFqRB4pHshaSDwshU/uWKE4k=",
         "owner": "kovidgoyal",
         "repo": "kitty",
-        "rev": "9775db3406b93fb57eb592ca2674571dcbe1211a",
+        "rev": "ea74dd6f33dc22527c1d20726516a727cbec3c59",
         "type": "github"
       },
       "original": {
@@ -1729,11 +1729,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1798032659,
-        "narHash": "sha256-cdftrTEeU28uR5ovnJ9Xs7WAsnWAkBi4XjYZNNjySJ0=",
+        "lastModified": 1798141115,
+        "narHash": "sha256-g9RJeTvxH4+18hq8g7uqHll1YKy20nB2ojNTeUtWVO0=",
         "ref": "main",
-        "rev": "522585c24b046fce3a824d40144a53ecb0014429",
-        "revCount": 214,
+        "rev": "b644070e4efce9f7e2a54d47f9185e8ec54d07f8",
+        "revCount": 216,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
@@ -2017,11 +2017,11 @@
         "systems": "systems_8"
       },
       "locked": {
-        "lastModified": 1797981301,
-        "narHash": "sha256-O6ksXiUj2HBjcoy7fiVvzFC9dC3mU4JRP1dypf0bz78=",
+        "lastModified": 1798141105,
+        "narHash": "sha256-BE9Yp48lcib/ifDERBI3U7MZFfHow4gz9wxmvdjhYg4=",
         "ref": "main",
-        "rev": "b948570ef9446b3adc394465fa924b494bc81f52",
-        "revCount": 5,
+        "rev": "e1a668b1901606dcf500e50c937fc3c0aed8b387",
+        "revCount": 6,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/scroll.git"
       },
