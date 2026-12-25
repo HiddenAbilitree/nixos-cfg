@@ -235,11 +235,11 @@
         "nixpkgs": "nixpkgs_13"
       },
       "locked": {
-        "lastModified": 1798140827,
-        "narHash": "sha256-KHe/ukCvrwN7MyEcB7z1n72jh7c2SjBmHeix5ChMt2g=",
+        "lastModified": 1798207180,
+        "narHash": "sha256-aN3305WyoVaydDe/2oG7ksk/8k16VlHeleiNZ1Nn+6M=",
         "ref": "main",
-        "rev": "604030b81f5dda56160801b239870a227b42bf94",
-        "revCount": 23,
+        "rev": "39942a5c6ee3a59d367ab61ebad98a5d637bbf03",
+        "revCount": 27,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/employment.git"
       },
@@ -1015,11 +1015,11 @@
     "kitty-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798086296,
-        "narHash": "sha256-1uAN3nLl3/mZL8Hir/ziFqRB4pHshaSDwshU/uWKE4k=",
+        "lastModified": 1798130065,
+        "narHash": "sha256-LWZ1ZXJ1PoiVglqrOWXerYyMbvwRZZQBlxv28+Uvvc4=",
         "owner": "kovidgoyal",
         "repo": "kitty",
-        "rev": "ea74dd6f33dc22527c1d20726516a727cbec3c59",
+        "rev": "1095c13b02c541aa7b412909701a9b261103f725",
         "type": "github"
       },
       "original": {
@@ -1378,11 +1378,11 @@
     },
     "nixpkgs_14": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
@@ -1729,11 +1729,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1798144421,
-        "narHash": "sha256-S3nXtZ/YJFkp3wyqDOtcjeRRLZYTVswGTJ4uVBttfDo=",
+        "lastModified": 1798207420,
+        "narHash": "sha256-P4AT8yKhkTiuCBORrSpEYvRrZxrR/BVsZzvFyzz/SJw=",
         "ref": "main",
-        "rev": "7de50645e8a5bee876bc39e9edb2d492076e36c4",
-        "revCount": 221,
+        "rev": "ef885858b4e8eafa13adf6e230d72b722327fb5e",
+        "revCount": 223,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
