@@ -1729,11 +1729,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1798207420,
-        "narHash": "sha256-P4AT8yKhkTiuCBORrSpEYvRrZxrR/BVsZzvFyzz/SJw=",
+        "lastModified": 1798208518,
+        "narHash": "sha256-OuiwMTA2Hmk6hQieE2vPq8NWRZb8whDvsYkMPitt9Pk=",
         "ref": "main",
-        "rev": "ef885858b4e8eafa13adf6e230d72b722327fb5e",
-        "revCount": 223,
+        "rev": "68b203fc8ee85b8ef480219f1361bc0bacceac8a",
+        "revCount": 224,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
