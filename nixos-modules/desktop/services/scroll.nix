@@ -13,7 +13,7 @@ lib.mkIf config.desktop.services.scroll.enable {
     (pkgs.writeTextFile {
       name = "scroll-udev";
       text = ''
-        SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_INPUT_MOUSE}=="1", ATTRS{idVendor}=="3710", ATTRS{idProduct}=="5406", TAG+="systemd", ENV{SYSTEMD_WANTS}+="scroll@%k.service"
+        SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_INPUT_MOUSE}=="1", ATTRS{idVendor}=="3710", ATTRS{idProduct}=="3414|5406", TAG+="systemd", ENV{SYSTEMD_WANTS}+="scroll@%k.service"
       '';
       destination = "/etc/udev/rules.d/70-scroll.rules";
     })
