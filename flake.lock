@@ -1813,11 +1813,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1798417686,
-        "narHash": "sha256-RYSkKpSC3x/HTjDN315WmgyfcNDwt9FXoJGXzjWN/IE=",
+        "lastModified": 1798516913,
+        "narHash": "sha256-9dUlDrLa/pRQBHnbN/gKBPPN9xfMkxeTe+K/vsRCezU=",
         "ref": "main",
-        "rev": "9945c84d9cbc45ff84aea38f7da44fda53ee264a",
-        "revCount": 269,
+        "rev": "0d3a95a047b72fcd5ac8f057dcd34ea89950e161",
+        "revCount": 271,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/private-nixos-cfg.git"
       },
