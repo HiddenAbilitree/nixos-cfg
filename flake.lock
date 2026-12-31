@@ -1407,11 +1407,11 @@
     },
     "nixpkgs_16": {
       "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
+        "lastModified": 1798585937,
+        "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
         "type": "github"
       },
       "original": {
@@ -1813,11 +1813,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1798516913,
-        "narHash": "sha256-9dUlDrLa/pRQBHnbN/gKBPPN9xfMkxeTe+K/vsRCezU=",
+        "lastModified": 1798693023,
+        "narHash": "sha256-5OvSBdn7UcippG2O/YG1YWC5ITZRg17NHTS73nq0+sM=",
         "ref": "main",
-        "rev": "0d3a95a047b72fcd5ac8f057dcd34ea89950e161",
-        "revCount": 271,
+        "rev": "4d45be89c08f105c9125c4a51a35bcb83ceb1410",
+        "revCount": 273,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/private-nixos-cfg.git"
       },
