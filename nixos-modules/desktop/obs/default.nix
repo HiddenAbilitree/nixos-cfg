@@ -6,7 +6,8 @@
 }:
 let
   obsBasePackage = pkgs.symlinkJoin {
-    name = "obs-studio-amd-dcc-workaround";
+    pname = "obs-studio-amd-dcc-workaround";
+    inherit (pkgs.obs-studio) version;
     paths = [ pkgs.obs-studio ];
     nativeBuildInputs = [ pkgs.makeWrapper ];
     postBuild = ''

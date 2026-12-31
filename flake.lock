@@ -1729,11 +1729,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1798418322,
-        "narHash": "sha256-7WHVHy9P2gCnDcZC00ZSSw7X4/Fqxy9Bvl9Gqtiam90=",
+        "lastModified": 1798712055,
+        "narHash": "sha256-rGrm/dKUEwt7ufnyrfPo0NVC7BYjQwhWIHvldL97R3c=",
         "ref": "main",
-        "rev": "3497a723007aef3bbb84e37a38b0402781bac5ad",
-        "revCount": 226,
+        "rev": "fb595c7ab7b864232caca6e2c0b966317a7d0b72",
+        "revCount": 229,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
@@ -2017,11 +2017,11 @@
         "systems": "systems_8"
       },
       "locked": {
-        "lastModified": 1798373062,
-        "narHash": "sha256-mFQX4HjycubGVP49cA41XA9at2u6xYk0bPh12bBMIgs=",
+        "lastModified": 1798711649,
+        "narHash": "sha256-sdM9MkdI6E8Bv4qMjFUzXE0J8a2r+hwIr0Z1qls1Hwk=",
         "ref": "main",
-        "rev": "98eab72df5c70d63aa00ecfe4912ce3a97a08e3f",
-        "revCount": 8,
+        "rev": "d935b8893dac76799f88b14bb6bf2ca449fcab37",
+        "revCount": 9,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/scroll.git"
       },

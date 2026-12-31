@@ -5,6 +5,19 @@ that require packages that are not in your current environment.
 
 Whenever possible, offload CPU heavy tasks to `thething` ssh host.
 
+## Commits, Pushes and Deploys
+
+Once a change is finished and verified, commit it without asking, and only your
+own changes.
+
+- Private GitHub repos: commit and push.
+- Public GitHub repos: commit, but do not push.
+
+Check with `gh repo view --json visibility` instead of guessing.
+
+When a change only takes effect once deployed, deploy it without asking, then
+verify that it works on the target.
+
 ## General Style Guidelines
 
 - Do not include comments in final code output.

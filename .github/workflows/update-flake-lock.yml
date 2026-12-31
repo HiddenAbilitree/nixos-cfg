@@ -47,15 +47,6 @@ jobs:
             --out-link "$RUNNER_TEMP/flake-build" \
             "${targets[@]}" > "$RUNNER_TEMP/flake-build.json"
 
-      - name: Push closures to Attic
-        shell: bash
-        run: |
-          set -euo pipefail
-          output_paths="$(jq -er '.[] | .outputs[]' "$RUNNER_TEMP/flake-build.json")"
-          test -n "$output_paths"
-          mapfile -t paths <<< "$output_paths"
-          attic-ci-push "${paths[@]}"
-
       - name: Commit and push flake lock
         shell: bash
         run: |
@@ -71,3 +62,12 @@ jobs:
           git add -- flake.lock
           git commit -m "chore: update flake.lock" -- flake.lock
           git push
+
+      - name: Push closures to Attic
+        shell: bash
+        run: |
+          set -euo pipefail
+          output_paths="$(jq -er '.[] | .outputs[]' "$RUNNER_TEMP/flake-build.json")"
+          test -n "$output_paths"
+          mapfile -t paths <<< "$output_paths"
+          attic-ci-push "${paths[@]}"
