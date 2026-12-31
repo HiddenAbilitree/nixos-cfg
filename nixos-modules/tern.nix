@@ -37,6 +37,13 @@ in
     (lib.mkIf (config.tern.server.enable || config.home-manager.users.ezhang.desktop.tern.enable) {
       system.extraDependencies = [ tern.src ];
     })
+    (lib.mkIf config.home-manager.users.ezhang.desktop.tern.enable {
+      environment.sessionVariables.TERMINAL = "tern";
+      xdg.terminal-exec = {
+        enable = true;
+        settings.default = [ "so.stencil.tern.desktop" ];
+      };
+    })
     (lib.mkIf config.tern.server.enable {
       users.users.ezhang.linger = true;
 

@@ -1,14 +1,10 @@
 {
   config,
   options,
-  packages-nix,
   lib,
   pkgs,
   ...
 }:
-let
-  kittyPackage = packages-nix.packages.${pkgs.stdenv.hostPlatform.system}.kitty;
-in
 {
   options.desktop.rofi.enable = lib.mkEnableOption "Rofi";
 
@@ -21,7 +17,7 @@ in
       }
       // lib.optionalAttrs (options.programs.rofi ? settings) {
         settings = {
-          terminal = "${kittyPackage}/bin/kitty";
+          terminal = "tern";
           font = "0xProto Nerd Font 12";
           kb-mode-next = "Right,Control+Tab";
           kb-mode-previous = "Left,Shift+Control+Tab";
@@ -30,7 +26,7 @@ in
         };
       }
       // lib.optionalAttrs (!(options.programs.rofi ? settings)) {
-        terminal = "${kittyPackage}/bin/kitty";
+        terminal = "tern";
         font = "0xProto Nerd Font 12";
         extraConfig = {
           kb-mode-next = "Right,Control+Tab";

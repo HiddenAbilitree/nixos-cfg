@@ -11,6 +11,7 @@ in
 {
   imports =
     lib.optionals isLinux [
+      ./blender
       ./brave
       ./cava
       ./doop
@@ -20,7 +21,6 @@ in
     ++ lib.optionals isLinux [
       ./gtk
       ./hyprland
-      ./kitty
       ./mpv
       ./noctalia
       ./notifications
@@ -100,7 +100,6 @@ in
             hyprpaper.enable = lib.mkDefault true;
             hypridle.enable = lib.mkDefault true;
           };
-          kitty.enable = lib.mkDefault true;
           mpv.enable = lib.mkDefault true;
           paper.enable = lib.mkDefault true;
           rofi.enable = lib.mkDefault true;
@@ -118,7 +117,7 @@ in
 
         xdg.mimeApps.defaultApplications = {
           "application/pdf" = [ "zathura" ];
-          "text/plain" = [ "kitty" ];
+          "text/plain" = [ "so.stencil.tern.open.desktop" ];
           "text/html" = [ "brave" ];
           "image/png" = [ "brave" ];
           "image/jpeg" = [ "brave" ];

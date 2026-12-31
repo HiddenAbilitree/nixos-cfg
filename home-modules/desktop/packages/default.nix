@@ -29,7 +29,6 @@ lib.mkIf config.desktop.enable {
       zed-editor
     ]
     ++ lib.optionals stdenv.hostPlatform.isLinux [
-      blender
       easyeffects
       packages-nix.packages.${pkgs.stdenv.hostPlatform.system}.employment
       font-manager

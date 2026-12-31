@@ -154,6 +154,9 @@ in
         render = {
           cm_auto_hdr = 0,
         },
+        input = {
+          scroll_factor = 0,
+        },
       })
 
       hl.monitor({ output = "${monitors.left}", mode = "highrr", position = "0x0", scale = "1" })
@@ -163,6 +166,9 @@ in
 
       ${appRuleConfig}
       hl.bind("SUPER + s", hl.dsp.focus({ workspace = "${spotifyWorkspace}" }))
+      hl.bind("SUPER + W", function()
+        hl.config({ input = { scroll_factor = hl.get_config("input.scroll_factor") == 0 and 1 or 0 } })
+      end)
       hl.on("hyprland.start", function()
         hl.exec_cmd("obs && ${lib.getExe obsCmd} replay start")
       end)

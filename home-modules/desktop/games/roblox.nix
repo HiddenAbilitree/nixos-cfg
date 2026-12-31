@@ -1,9 +1,16 @@
 {
   config,
   lib,
+  packages-nix,
+  pkgs,
   ...
 }:
+let
+  inherit (packages-nix.packages.${pkgs.stdenv.hostPlatform.system}) tuxblox;
+in
 lib.mkIf config.desktop.games.roblox.enable {
+  home.packages = [ tuxblox ];
+  ai.mcp.servers.roblox-studio.command = lib.getExe tuxblox.studio-mcp;
   services.flatpak.packages = [
     "org.vinegarhq.Sober"
   ];
