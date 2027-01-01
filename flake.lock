@@ -1012,23 +1012,6 @@
         "type": "github"
       }
     },
-    "kitty-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1798627111,
-        "narHash": "sha256-AxgxT0HIO7ypdtXXWZRagoAt8Tz+VT+PqdSqBC8yXQk=",
-        "owner": "kovidgoyal",
-        "repo": "kitty",
-        "rev": "a4ff56ad55edbcc64c0e708105152ebbff0b4a50",
-        "type": "github"
-      },
-      "original": {
-        "owner": "kovidgoyal",
-        "ref": "nightly",
-        "repo": "kitty",
-        "type": "github"
-      }
-    },
     "lanzaboote": {
       "inputs": {
         "crane": "crane",
@@ -1378,11 +1361,11 @@
     },
     "nixpkgs_14": {
       "locked": {
-        "lastModified": 1798133650,
-        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
+        "lastModified": 1798707818,
+        "narHash": "sha256-TbqgSnCgbXo0j6r/7eFWSHj5cYQFL4CGfG7kNivfRgU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+        "rev": "11059ad89cac3bcc4be50a035eeceb52e0545eec",
         "type": "github"
       },
       "original": {
@@ -1721,7 +1704,6 @@
     "packages-nix": {
       "inputs": {
         "employment": "employment",
-        "kitty-src": "kitty-src",
         "nix-bisect": "nix-bisect",
         "nix-update": "nix-update",
         "nixpkgs": "nixpkgs_14",
@@ -1729,11 +1711,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1798755506,
-        "narHash": "sha256-hH1fyq9ou5FhqtpZvIISoTgl3gl5m2Bfakj+yighbhc=",
+        "lastModified": 1798836767,
+        "narHash": "sha256-oE1OnfwAJE5kqZ9T3vNfNGSuteuyN/PbUT4cq0NgXZU=",
         "ref": "main",
-        "rev": "cd4ac6c3264176a48284d683b5c78bb23c7507d4",
-        "revCount": 231,
+        "rev": "c3d1307bf1883d27a8f92237f74a4303680bf058",
+        "revCount": 238,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
