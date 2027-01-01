@@ -17,8 +17,9 @@ description: >-
 ## Ask first
 
 Before creating anything, ask the user these questions with the harness's
-question tool (`ask`, `AskUserQuestion`), all in one call or as few as its limits
-allow. Without such a tool, ask them in one message and wait for the reply.
+question tool (`ask`, `AskUserQuestion`), all in one call or as few as its
+limits allow. Without such a tool, ask them in one message and wait for the
+reply.
 
 | Question | Options, default first |
 | --- | --- |
@@ -33,8 +34,9 @@ allow. Without such a tool, ask them in one message and wait for the reply.
   otherwise the default. The stack has no default.
 - Infer the name, the one-sentence description and whether the project needs
   secrets. Add a question only for what cannot be inferred.
-- GitHub Actions only sees pushed commits. If the answers combine it with a local
-  repository or with pushing only when asked, ask which of the two to change.
+- GitHub Actions only sees pushed commits. If the answers combine it with a
+  local repository or with pushing only when asked, ask which of the two to
+  change.
 - When adding an app to an existing project, ask only for the app's stack. The
   project's `AGENTS.md` settles the rest.
 - When the task you were given already contains the answers, ask nothing.
@@ -282,9 +284,9 @@ keep ci secrets in github secrets or whatever ci is being used.)
 
 ### 6. CI
 
-Only when checks run in GitHub Actions. Write `.github/workflows/ci.yml` with the
-steps the stack needs, and set each action to the major version of its latest
-release (`gh api repos/<owner>/<repo>/releases/latest --jq .tag_name`):
+Only when checks run in GitHub Actions. Write `.github/workflows/ci.yml` with
+the steps the stack needs, and set each action to the major version of its
+latest release (`gh api repos/<owner>/<repo>/releases/latest --jq .tag_name`):
 
 ```yaml
 name: ci
@@ -365,7 +367,6 @@ You must resolve ALL lint issues, regardless of whether you caused it.
 - Bun for runtime and package management. Never Node, never npm.
 - Tailwind for styling. Never vanilla CSS.
 - Prefer the language's own idioms over hand-rolled equivalents.
-- Write any scripting in TypeScript.
 
 ## Secrets
 
@@ -382,7 +383,8 @@ You must resolve ALL lint issues, regardless of whether you caused it.
 `cargo clippy --fix` refuses to run with uncommitted changes, hence
 `--allow-dirty`.
 
-When checks run in GitHub Actions, replace the two "After any change" lines with:
+When checks run in GitHub Actions, replace the two "After any change" lines
+with:
 
 ```markdown
 Never build, lint, type-check or test to check a change. CI does all of it, and its result is your verification: it replaces any general instruction to run checks before you reply.

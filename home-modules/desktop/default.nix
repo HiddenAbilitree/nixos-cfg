@@ -14,7 +14,6 @@ in
       ./blender
       ./brave
       ./cava
-      ./doop
       ./games
     ]
     ++ [ ./ghostty ]
@@ -29,7 +28,6 @@ in
     ]
     ++ [ ./packages ]
     ++ lib.optionals isLinux [
-      ./paper
       ./rofi
     ]
     ++ [ ./spicetify ]
@@ -93,7 +91,6 @@ in
           browser.enable = lib.mkDefault true;
           cava.enable = lib.mkDefault true;
           dark-mode.enable = lib.mkDefault true;
-          doop.enable = lib.mkDefault true;
           hyprland = {
             enable = lib.mkDefault true;
             hyprlock.enable = lib.mkDefault true;
@@ -101,7 +98,6 @@ in
             hypridle.enable = lib.mkDefault true;
           };
           mpv.enable = lib.mkDefault true;
-          paper.enable = lib.mkDefault true;
           rofi.enable = lib.mkDefault true;
           noctalia.enable = lib.mkDefault false;
           positron.enable = lib.mkDefault true;

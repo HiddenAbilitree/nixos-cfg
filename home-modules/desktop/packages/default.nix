@@ -29,6 +29,7 @@ lib.mkIf config.desktop.enable {
       zed-editor
     ]
     ++ lib.optionals stdenv.hostPlatform.isLinux [
+      discord-phoenix
       easyeffects
       packages-nix.packages.${pkgs.stdenv.hostPlatform.system}.employment
       font-manager
@@ -49,14 +50,6 @@ lib.mkIf config.desktop.enable {
       equibop-discord
       wineWow64Packages.waylandFull
       wl-clipboard
-      zoom-us
       zotero
     ];
-
-  home.activation.zoomWayland = lib.mkIf pkgs.stdenv.hostPlatform.isLinux (
-    lib.hm.dag.entryAfter [ "writeBoundary" ] ''
-      run ${lib.getExe pkgs.crudini} --ini-options=nospace --set \
-        ${lib.escapeShellArg "${config.xdg.configHome}/zoomus.conf"} General xwayland false
-    ''
-  );
 }

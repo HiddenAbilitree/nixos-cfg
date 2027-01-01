@@ -76,7 +76,15 @@ let
     }
     {
       name = "winner-minecraft-workspace";
-      class = ".*Minecraft.*";
+      class = ".*[mM]inecraft.*";
+      band = "primary";
+      slot = 2;
+      silent = true;
+    }
+    {
+      name = "winner-minecraft-glfw-workspace";
+      class = "^$";
+      title = "Minecraft.*";
       band = "primary";
       slot = 2;
       silent = true;
@@ -130,8 +138,9 @@ let
         workspace = "${toString (bandWorkspace rule)}${
           lib.optionalString (rule.silent or false) " silent"
         }";
+        titleMatch = lib.optionalString (rule ? title) '', initial_title = "${rule.title}"'';
       in
-      ''hl.window_rule({ name = "${rule.name}", match = { initial_class = "${rule.class}" }, workspace = "${workspace}" })'';
+      ''hl.window_rule({ name = "${rule.name}", match = { initial_class = "${rule.class}"${titleMatch} }, workspace = "${workspace}" })'';
   appRuleConfig = lib.concatStringsSep "\n" (map emitRule appRules);
   spotifyWorkspace = toString (
     bandWorkspace (

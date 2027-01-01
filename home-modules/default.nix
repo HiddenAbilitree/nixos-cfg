@@ -55,6 +55,7 @@
         git.overrideGpg = true;
         disableStartupPopups = true;
         quitOnTopLevelReturn = true;
+        update.method = "never";
       };
       enableZshIntegration = false;
       enableBashIntegration = false;

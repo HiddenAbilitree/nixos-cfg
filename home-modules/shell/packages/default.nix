@@ -17,7 +17,11 @@
         awscli2
         cf
         cloudflared
-        devenv
+        (devenv.override {
+          nixVersions = nixVersions // {
+            nixComponents_git = nixVersions.nixComponents_2_35;
+          };
+        })
         huggingface-cli
         typst
         tokei
