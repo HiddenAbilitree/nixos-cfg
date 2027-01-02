@@ -593,11 +593,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798822959,
-        "narHash": "sha256-tpjTkpqqz2Ycv+to7TDnCtRO4O4UtjpN5cqQ5/bnE6k=",
+        "lastModified": 1798844895,
+        "narHash": "sha256-AX4vn5rMy4MipHmAkZz9Y3eNPwiY9rtiqIqWpJbHh/w=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "4b19d9a87173599cbc6fe1b58d6ca4515d93fdd5",
+        "rev": "86e4c5e574927bbf1f3355718c720b2e6d722a6a",
         "type": "github"
       },
       "original": {
@@ -704,11 +704,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1798828904,
-        "narHash": "sha256-tRvi+OsR78RkcKdbo3aovMLnutYJjugdt3hnQNkMTWE=",
+        "lastModified": 1798837982,
+        "narHash": "sha256-q66/b2wz7OOkf/6XL+EPQMm9lzSKOjchIxoCEv0cUH4=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "8aa1702ba513ba61703ebd160be533fc2e88b3e7",
+        "rev": "87679d0f2626d85a2eb361585aeaa43e21bc3e8f",
         "type": "github"
       },
       "original": {
@@ -1060,11 +1060,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1798833629,
-        "narHash": "sha256-qA4QcesRrbfUawLCWZ7Sk5p2Mo4uugPZ+ZEQItJRCAI=",
+        "lastModified": 1798852313,
+        "narHash": "sha256-7sCZAyYnqIVAkIx/MSfJDOewYxaPZpYCM6AcNfOxUDE=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "22c7dbdc8e9c5c1714e0271f5917b178ae551606",
+        "rev": "9b1e1feb8395e17f4e0acedb60d4ace7e5db21ca",
         "type": "github"
       },
       "original": {
@@ -1711,11 +1711,11 @@
         "tokyonight-src": "tokyonight-src"
       },
       "locked": {
-        "lastModified": 1798844074,
-        "narHash": "sha256-tUgwJcAv68v3jRKm+5eoF7aE+8sBxw6u9QB4eexyHTo=",
+        "lastModified": 1798844134,
+        "narHash": "sha256-Z8z2Reyf+iOsQEsDHeLUaavPuGRR0L00sOZVigonJMc=",
         "ref": "main",
-        "rev": "c666a8b70f28a2a17c934244eeef82d3730f61ff",
-        "revCount": 243,
+        "rev": "1ecd73fc72e2cce8a73e192c404f8d014372f9ea",
+        "revCount": 244,
         "type": "git",
         "url": "ssh://git@github.com/HiddenAbilitree/packages.git"
       },
